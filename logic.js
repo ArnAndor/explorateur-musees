@@ -14,7 +14,8 @@ export function museumLabel({Nom_officiel : name, Ville : city}) {
 // Une recherche vide ('' ou '   ') renvoie une copie de tous les musées.
 export function searchMuseums(museums, query) {
   // TODO: replace the line below with your code.
-  return [];
+   const search = query.trim().toLowerCase()
+   return museums.filter((item)=>item.Nom_officiel.toLowerCase().includes(search) || item.Ville.toLowerCase().includes(search))
 }
 
 // US-3 — findMuseum(museums, id) renvoie le musée dont l'Identifiant vaut id, ou undefined.

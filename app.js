@@ -25,3 +25,10 @@ for(const museum of MUSEUMS){
     // 
     list.append(item)
 }
+
+const form = document.querySelector('#recherche');
+
+form.addEventListener('submit', (event) => {
+    event.preventDefault();
+    
+})
