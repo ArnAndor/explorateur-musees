@@ -15,7 +15,7 @@ export function museumLabel({Nom_officiel : name, Ville : city}) {
 export function searchMuseums(museums, query) {
   // TODO: replace the line below with your code.
    const search = query.trim().toLowerCase()
-   return museums.filter((item)=>item.Nom_officiel.toLowerCase().includes(search) || item.Ville.toLowerCase().includes(search))
+   return museums.filter((item)=>item.Nom_officiel.toLowerCase().includes(search) || item.Ville.toLowerCase().includes(search));
 }
 
 // US-3 — findMuseum(museums, id) renvoie le musée dont l'Identifiant vaut id, ou undefined.
