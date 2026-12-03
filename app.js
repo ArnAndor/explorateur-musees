@@ -30,13 +30,13 @@ for(const museum of MUSEUMS){
 
 // US-2
 const form = document.querySelector('#recherche');
-const loupi = document.querySelector('#champ-recherche');
+const searchField = document.querySelector('#champ-recherche');
 const error = document.querySelector('#erreur-recherche');
 
 
 form.addEventListener('submit', (event) => {
     event.preventDefault();
-    const message = searchMuseums(loupi.value);
+    const message = searchMuseums(searchField.value);
     error.textContent = message
     
 })
