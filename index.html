@@ -12,9 +12,12 @@
       <p>Les musées de France de la région, d'après le ministère de la Culture.</p>
     </header>
 
+
+
+
     <main class="contenu">
       <form id="recherche" class="recherche" novalidate>
-        <label for="champ-recherche">Rechercher un musée ou une ville</label>
+        <label for="champ-recherche">Rechercher un musée, une ville ou un département</label>
         <div class="recherche-ligne">
           <input id="champ-recherche" name="query" type="search" aria-describedby="erreur-recherche">
           <button type="submit">Rechercher</button>
@@ -22,11 +25,50 @@
         <p id="erreur-recherche" class="erreur"></p>
       </form>
 
+
+
+
+      <label for="departement">Département</label>
+      <select id="departement" name="departement">
+        <option value="">Tous les départements</option>
+        <option value="Côtes-d'Armor">Côtes-d'Armor</option>
+        <option value="Finistère">Finistère</option>
+        <option value="Ille-et-Vilaine">Ille-et-Vilaine</option>
+        <option value="Morbihan">Morbihan</option>
+      </select>
+
+
+
+
       <p id="resume" class="resume"></p>
       <ul id="liste" class="liste"></ul>
 
+
+
+
+      <dialog id="image-dialog" class="image-dialog" aria-labelledby="image-dialog-title">
+        <div class="image-dialog-entete">
+          <h2 id="image-dialog-title">Détails du musée</h2>
+          <form method="dialog">
+            <button type="submit">Fermer</button>
+          </form>
+        </div>
+        <div class="museum-details">
+          <p><strong>Nom :</strong> <span id="museum-name"></span></p>
+          <p><strong>Ville :</strong> <span id="museum-city"></span></p>
+          <p><strong>Département :</strong> <span id="museum-department"></span></p>
+        </div>
+        <img src="img/musee.jpg" alt="Photo d’un musée">
+      </dialog>
+
+
+
+
       <section id="detail" class="detail" aria-live="polite"></section>
     </main>
+
+
+
 
     <footer class="pied">
       <p>
@@ -34,6 +76,9 @@
         Musées de France, base Muséofile</a>, ministère de la Culture, Licence Ouverte 2.0.
       </p>
     </footer>
+
+
+
 
     <script type="module" src="app.js"></script>
   </body>
