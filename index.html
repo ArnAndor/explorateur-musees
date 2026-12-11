@@ -13,8 +13,6 @@
     </header>
 
 
-
-
     <main class="contenu">
       <form id="recherche" class="recherche" novalidate>
         <label for="champ-recherche">Rechercher un musée, une ville ou un département</label>
@@ -25,8 +23,9 @@
         <p id="erreur-recherche" class="erreur"></p>
       </form>
 
-
-
+      <button id="effacer-recherche" class="effacer-recherche" type="button">
+        Effacer la recherche
+      </button>
 
       <label for="departement">Département</label>
       <select id="departement" name="departement">
@@ -37,13 +36,10 @@
         <option value="Morbihan">Morbihan</option>
       </select>
 
-
-
-
+      <!-- L'état du chargement : un message pour le visiteur -->
+       <p id="etat" class="etat" role="status"></p>
       <p id="resume" class="resume"></p>
       <ul id="liste" class="liste"></ul>
-
-
 
 
       <dialog id="image-dialog" class="image-dialog" aria-labelledby="image-dialog-title">
@@ -62,12 +58,8 @@
       </dialog>
 
 
-
-
       <section id="detail" class="detail" aria-live="polite"></section>
     </main>
-
-
 
 
     <footer class="pied">
@@ -76,8 +68,6 @@
         Musées de France, base Muséofile</a>, ministère de la Culture, Licence Ouverte 2.0.
       </p>
     </footer>
-
-
 
 
     <script type="module" src="app.js"></script>

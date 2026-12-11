@@ -6,6 +6,15 @@
 // le tableau des musées (le champ « data » de la réponse), ou null si la réponse n'est pas ok (404, 500...).
 // (Écrite avec le groupe, pendant le pas à pas.)
 export async function loadMuseums(url) {
-  // TODO: replace the line below with your code.
-  return [];
+  // fetch : la requête part ; await attend la réponse
+  const response = await fetch(url);
+  // Réponse pas ok (404, 500...) : rien à lire
+  if (!response.ok) {
+    // null : « pas de musées », la page le dira
+    return null;
+  }
+  // json() transforme la réponse en objets JavaScript
+  const answer = await response.json();
+  // Le tableau des musées est dans la propriété data
+  return answer.data;
 }

@@ -6,8 +6,6 @@
 }
 
 
-
-
 :root {
   --couleur-texte: #1c1e21;
   --couleur-fond: #ffffff;
@@ -21,8 +19,6 @@
 }
 
 
-
-
 body {
   margin: 0;
   font-family: system-ui, sans-serif;
@@ -30,8 +26,6 @@ body {
   color: var(--couleur-texte);
   background: var(--couleur-fond);
 }
-
-
 
 
 .entete,
@@ -43,13 +37,9 @@ body {
 }
 
 
-
-
 .entete h1 {
   margin-bottom: 0;
 }
-
-
 
 
 .recherche label {
@@ -59,14 +49,10 @@ body {
 }
 
 
-
-
 .recherche-ligne {
   display: flex;
   gap: var(--espace-1);
 }
-
-
 
 
 .recherche input {
@@ -77,8 +63,6 @@ body {
   border: 2px solid var(--couleur-bordure);
   border-radius: 6px;
 }
-
-
 
 
 button {
@@ -92,39 +76,54 @@ button {
 }
 
 
-
-
 button:focus-visible,
 input:focus-visible {
   outline: 3px solid var(--couleur-accent);
   outline-offset: 2px;
 }
 
+.effacer-recherche {
+  display: block;
+  margin: 0 0 var(--espace-3);
+  color: var(--couleur-accent);
+  background: var(--couleur-fond);
+  border-color: var(--couleur-accent);
+}
 
+.effacer-recherche:hover {
+  color: var(--couleur-fond);
+  background: var(--couleur-accent);
+}
 
 
 .erreur {
   min-height: 1.5em;
+  margin: 0;
   color: var(--couleur-erreur);
   font-weight: 700;
 }
 
-
-
+/* L'état du chargement : un message bien visible */
+.etat {
+  /* de l'espace autour du texte */
+  padding: var(--espace-2);
+  /* en gras */
+  font-weight: 700;
+  /* Un fond gris clair */
+  background: var(--couleur-surface);
+  /* Un trait bleu à gauche */
+  border-left: 4px solid var(--couleur-accent);
+}
 
 .resume {
   font-weight: 700;
 }
 
 
-
-
 .liste {
   padding: 0;
   list-style: none;
 }
-
-
 
 
 .liste li {
@@ -136,8 +135,6 @@ input:focus-visible {
 }
 
 
-
-
 .liste li button {
   width: 100%;
   text-align: left;
@@ -145,7 +142,6 @@ input:focus-visible {
   background: var(--couleur-surface);
   border-color: var(--couleur-surface);
 }
-
 
 .liste li .favoris {
   width: auto;
@@ -158,8 +154,6 @@ input:focus-visible {
 }
 
 
-
-
 .detail:not(:empty) {
   margin-top: var(--espace-3);
   padding: var(--espace-2);
@@ -168,13 +162,9 @@ input:focus-visible {
 }
 
 
-
-
 .pied {
   font-size: 0.9rem;
 }
-
-
 
 
 /*Liste des musées*/
@@ -187,22 +177,16 @@ a {
 }
 
 
-
-
 a:hover{
   background-color: #a3b6d3;
   transition: background-color 0.3s;
 }
 
 
-
-
 a:focus-visible{
   outline: 3px solid #76a7eb;   
   outline-offset: 3px;
 }
-
-
 
 
 /*En-tete qui se glisse*/
@@ -212,8 +196,6 @@ a:focus-visible{
   top: 0;
   z-index: 1;
 }
-
-
 
 
 /*Liste déroulante*/
