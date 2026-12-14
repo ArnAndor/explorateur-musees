@@ -1,5 +1,7 @@
 # Brittany museums explorer
 
+https://arnandor.github.io/explorateur-musees/
+
 ## What it does
 A page to browse the museums of Brittany: search by name or city,
 open the details of a museum. The data comes from an open API.
