@@ -18,7 +18,6 @@ open the details of a museum. The data comes from an open API.
 ![Desktop view, 1280 px](captures/web-detail.png)
 
 ![Mobile view, 375 px](captures/mobile.png)
-
 ![Mobile view, 375 px](captures/mobile-detail.png)
 
 ## Data source and licence
@@ -33,6 +32,8 @@ Open the folder in VS Code, then open index.html with Live Preview.
 node --test projet-1.test.js
 
 node --test projet-1.defi.test.js
+
+node --test projet-1-us4.test.js
 
 ## AI usage
 (tools used and what for, or "none")
