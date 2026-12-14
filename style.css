@@ -82,6 +82,7 @@ input:focus-visible {
   outline-offset: 2px;
 }
 
+
 .effacer-recherche {
   display: block;
   margin: 0 0 var(--espace-3);
@@ -89,6 +90,7 @@ input:focus-visible {
   background: var(--couleur-fond);
   border-color: var(--couleur-accent);
 }
+
 
 .effacer-recherche:hover {
   color: var(--couleur-fond);
@@ -103,6 +105,7 @@ input:focus-visible {
   font-weight: 700;
 }
 
+
 /* L'état du chargement : un message bien visible */
 .etat {
   /* de l'espace autour du texte */
@@ -114,6 +117,7 @@ input:focus-visible {
   /* Un trait bleu à gauche */
   border-left: 4px solid var(--couleur-accent);
 }
+
 
 .resume {
   font-weight: 700;
@@ -142,6 +146,7 @@ input:focus-visible {
   background: var(--couleur-surface);
   border-color: var(--couleur-surface);
 }
+
 
 .liste li .favoris {
   width: auto;
@@ -199,9 +204,39 @@ a:focus-visible{
 
 
 /*Liste déroulante*/
+select,
+::picker(select) {
+  appearance: base-select;
+  border: 1.5px solid var(--couleur-accent);
+  border-radius: 5px;
+}
+
 #departement{
   font-size: 17px;
-  border-radius: 5px;
-  font-weight: bold;
-  background-color: rgb(233, 227, 227);
+  /* font-weight: bold; */
+  cursor: pointer;
+  background-color: var(--couleur-fond);
+}
+
+/*hover de la liste déroulante*/
+#departement:hover{
+  background-color: #d9d9dd;
+}
+
+
+
+.image-dialog img {
+  display: block;
+  max-width: 100%;
+  max-height: 60vh;
+  margin: 0 auto;
+  object-fit: contain;
+}
+
+/*media query dekstop*/
+@media (width: min(90vw, 42rem)){
+  .image-dialog{
+     max-height: 90vh;
+  overflow: auto;
+  }
 }
