@@ -114,3 +114,24 @@ export function resultSummary(count, total) {
     return count + ' musées sur ' + total;
   }
 }
+
+// T5 : un nouveau tableau, avec ou sans cet identifiant
+export function toggleFavorite(favorites, id) {
+  // Déjà favori : on le retire (filter)
+  if (favorites.includes(id)) {
+    // Tous les favoris, sauf celui-ci
+    return favorites.filter((favorites) => favorites !== id);
+  }
+  // Pas encore favori : on l'ajoute à la fin
+  return [...favorites, id];
+}
+
+// T5 : le texte du compteur
+export function favoritesLabel(count) {
+  // Aucun favori
+  if (count === 0) {
+    return 'Aucun favori';
+  }
+  // Un seul, ou plusieurs
+  return count === 1 ? '1 favori' : `${count} favoris`
+}
