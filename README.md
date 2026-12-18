@@ -38,5 +38,7 @@ node --test projet-1.defi.test.js
 
 node --test projet-1-us4.test.js
 
+node --test projet-1-us7.test.js
+
 ## AI usage
 (tools used and what for, or "none")
